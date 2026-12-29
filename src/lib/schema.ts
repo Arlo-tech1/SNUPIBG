@@ -41,7 +41,7 @@ export function siteGraph() {
         description: site.description,
         homeLocation: { "@type": "City", name: site.location },
         knowsAbout,
-        sameAs: [channels.twitch, channels.kick, channels.youtube, channels.instagram],
+        sameAs: [channels.twitch, channels.kick, channels.youtube, channels.tiktok, channels.instagram],
       },
     ],
   };
