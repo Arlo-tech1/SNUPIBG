@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   path: "/community",
   title: "Community",
-  description: "Find SNUPIBG on Discord, Twitch, Kick, YouTube and Instagram.",
+  description: "Find SNUPIBG on Discord, Twitch, Kick, YouTube, TikTok and Instagram.",
 });
 
 export default function CommunityPage() {
@@ -32,7 +32,7 @@ export default function CommunityPage() {
         </section>
         <section aria-labelledby="community-social">
           <h2 id="community-social" className="section-title mb-4"><Words>Keep in touch</Words></h2>
-          <ChannelLinks channels={["discord", "instagram", "linkedin"]} />
+          <ChannelLinks channels={["tiktok", "discord", "instagram", "linkedin"]} />
         </section>
       </div>
     </section>
