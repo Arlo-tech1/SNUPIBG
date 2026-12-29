@@ -39,7 +39,7 @@ export function SiteFooter() {
           </ul>
         </nav>
         <div className="footer-channels"><h2 className="footer-label"><Words>Find Snupi</Words></h2><ul aria-label="Channels">
-          {([...streamChannels, "discord", "instagram", "linkedin"] as const).map((platform) => <li key={platform}><a aria-label={channelDirectory[platform].name + " (opens in a new tab)"} title={channelDirectory[platform].name} href={channelDirectory[platform].href} target="_blank" rel="noreferrer"><ChannelMark platform={platform} /></a></li>)}
+          {([...streamChannels, "tiktok", "discord", "instagram", "linkedin"] as const).map((platform) => <li key={platform}><a aria-label={channelDirectory[platform].name + " (opens in a new tab)"} title={channelDirectory[platform].name} href={channelDirectory[platform].href} target="_blank" rel="noreferrer"><ChannelMark platform={platform} /></a></li>)}
         </ul></div>
         <p className="footer-privacy"><Words>Your language, sound, theme, and game score are saved in this browser.</Words> <PrivacyOpenButton /></p>
       </div>
